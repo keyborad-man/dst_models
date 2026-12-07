@@ -1,0 +1,19 @@
+# Local sync / helper scripts (not part of mod source)
+sync_to_dst.ps1
+
+# Dependencies & logs
+node_modules/
+*.log
+*.tmp
+*.bak
+
+# OS generated files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor / IDE directories
+.vscode/
+.idea/
+*.swp
+*.swo
